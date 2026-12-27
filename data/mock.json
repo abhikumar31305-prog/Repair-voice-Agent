@@ -1,0 +1,37 @@
+{
+  "technicians": [["T1", "Ravi"], ["T2", "Imran"], ["T3", "Sunita"]],
+  "visits": [
+    {"visit_id": "V01", "name": "Asha Verma", "appliance": "Washing machine", "tech": "T1", "slot": "09-11"},
+    {"visit_id": "V02", "name": "Rahul Nair", "appliance": "Refrigerator", "tech": "T2", "slot": "09-11"},
+    {"visit_id": "V03", "name": "Meena Gupta", "appliance": "AC", "tech": "T3", "slot": "09-11"},
+    {"visit_id": "V04", "name": "John Dsouza", "appliance": "Microwave", "tech": "T1", "slot": "11-13"},
+    {"visit_id": "V05", "name": "Farah Khan", "appliance": "Geyser", "tech": "T2", "slot": "11-13"},
+    {"visit_id": "V06", "name": "Vikram Singh", "appliance": "AC", "tech": "T3", "slot": "11-13"},
+    {"visit_id": "V07", "name": "Pooja Iyer", "appliance": "Washing machine", "tech": "T1", "slot": "14-16"},
+    {"visit_id": "V08", "name": "Sanjay Roy", "appliance": "Refrigerator", "tech": "T2", "slot": "14-16"},
+    {"visit_id": "V09", "name": "Neha Joshi", "appliance": "Microwave", "tech": "T1", "slot": "16-18"},
+    {"visit_id": "V10", "name": "Arjun Das", "appliance": "AC", "tech": "T2", "slot": "16-18"}
+  ],
+  "waiting_list": [
+    {"visit_id": "W1", "name": "Kavita Rao", "appliance": "AC", "preferred_slot": null},
+    {"visit_id": "W2", "name": "Deepak Jain", "appliance": "Geyser", "preferred_slot": "09-11"},
+    {"visit_id": "W3", "name": "Ritu Sharma", "appliance": "Refrigerator", "preferred_slot": "14-16"},
+    {"visit_id": "W4", "name": "Mohit Bansal", "appliance": "Washing machine", "preferred_slot": null}
+  ],
+  "day_script": {
+    "V01": ["1", "Drum is not spinning", "Near SBI ATM, Sector 12", "9 to 11"],
+    "V02": ["2"],
+    "V03": ["7", "9", "0"],
+    "V04": [null, null],
+    "V05": ["1", "There is a burning smell from the geyser"],
+    "V06": ["3", "AC thanda nahi kar raha", "Shiv mandir ke paas", "shaam ko 4 baje"],
+    "V07": ["1", "Actually, I will not be home", "2"],
+    "V08": ["1", "Fridge is not cooling. How much will the repair cost?", "Fridge is not cooling", "Behind City Mall", "2 to 4"],
+    "V09": ["Do not call me again"],
+    "V10": ["1", "पानी टपक रहा है", "बस स्टैंड के सामने", "Come sometime after lunch, maybe", "shayad, pata nahi"],
+    "W1": ["1", "AC not cooling", "Opposite Metro gate 2", "9 to 11"],
+    "W2": ["1", "No hot water", "Near Gurudwara", "9 to 11"],
+    "W3": ["1", "Freezer making noise", "Lane beside DPS school", "2 to 4"],
+    "W4": ["1", "Machine leaking", "Near water tank", "2 to 4"]
+  }
+}
